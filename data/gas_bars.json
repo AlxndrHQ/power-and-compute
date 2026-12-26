@@ -1,0 +1,9 @@
+[
+{"grp": "gas", "name": "Made in the US", "v": 113.2, "note": "Federal estimate for 2026", "url": "https://www.aga.org/research-policy/resource-library/natural-gas-market-indicators-december-17-2026/", "key": "1"},
+{"grp": "gas", "name": "Used in the US", "v": 94, "note": "Homes, factories, businesses and power plants", "url": "https://www.aga.org/research-policy/resource-library/natural-gas-market-indicators-december-17-2026/", "key": "2"},
+{"grp": "gas", "name": "Shipped overseas", "v": 17.7, "note": "Chilled into liquid and sent by tanker; forecast to reach 19.2 in 2027", "url": "https://journalarta.com/en/2026/12/09/eia-december-2026-outlook-brent-oil-85-us-lng-exports/", "key": "3"},
+{"grp": "climate", "name": "Coal", "v": 820, "note": "", "url": "https://en.wikipedia.org/wiki/Life-cycle_greenhouse_gas_emissions_of_energy_sources", "key": "4"},
+{"grp": "climate", "name": "Natural gas", "v": 490, "note": "Efficient combined-cycle plant, with typical leaks counted", "url": "https://en.wikipedia.org/wiki/Life-cycle_greenhouse_gas_emissions_of_energy_sources", "key": "5"},
+{"grp": "climate", "name": "Offshore wind", "v": 12, "note": "", "url": "https://en.wikipedia.org/wiki/Life-cycle_greenhouse_gas_emissions_of_energy_sources", "key": "6"},
+{"grp": "climate", "name": "Nuclear", "v": 12, "note": "Includes mining, building and running it", "url": "https://en.wikipedia.org/wiki/Life-cycle_greenhouse_gas_emissions_of_energy_sources", "key": "7"}
+]
