@@ -1,12 +1,14 @@
 # Power & Compute
 
-Data centers and the grid across Virginia, Maryland, West Virginia and Pennsylvania. Live at https://alxndrhq.github.io/wealth-master-repo/power-and-compute/
+Data centers and the grid across Virginia, Maryland, West Virginia and Pennsylvania. Live at https://alxndrhq.github.io/power-and-compute/
+
+A static page on GitHub Pages, published from `main`. It has an entry on the [Master Index](https://alxndrhq.github.io/wealth-master-repo/) and links both ways with [Semiconductor Earnings](https://alxndrhq.github.io/Semiconductor-Earnings-Discussion/). It began as a folder of `wealth-master-repo` and moved here, history included, on 2026-12-26
 
 ## Update it
 
-1. Edit the JSON in `data/`. Never hand-edit the block between `/*DATA-START*/` and `/*DATA-END*/` in `index.html`.
-2. Run `python3 power-and-compute/tools/build.py`. It checks every row, then embeds the data in `index.html`.
-3. Commit `data/` and `index.html` together and push to `main`.
+1. Edit the JSON in `data/`. Never hand-edit the block between `/*DATA-START*/` and `/*DATA-END*/` in `index.html` or `classic.html`.
+2. Run `python3 tools/build.py`. It checks every row, then embeds the data in both pages.
+3. Commit `data/` and the pages together and push to `main`.
 
 Every row keeps the same fields as its neighbors, a unique `key`, and an https `url` to the source of the claim.
 
@@ -26,4 +28,4 @@ County names are written `Loudoun, VA`. Several in one row are joined with `; `.
 
 ## Two looks, one set of data
 
-`index.html` is the main page, in the Algos & Co. slide style (gradient headlines, graph paper, line drawings). `classic.html` is the same page in the original serif look, kept as a fallback. `tools/build.py` embeds `data/*.json` in both. If a fixed sentence outside the DATA markers has to change, change it in both files. `blueprint.html` only redirects to the main page. Frozen copies are in `../archive/`.
+`index.html` is the main page, in the Algos & Co. slide style (gradient headlines, graph paper, line drawings). `classic.html` is the same page in the original serif look, kept as a fallback. `tools/build.py` embeds `data/*.json` in both. If a fixed sentence outside the DATA markers has to change, change it in both files. `blueprint.html` only redirects to the main page. Frozen copies are in `archive/`.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check data/*.json and embed it in every page in PAGES. Run from anywhere: python3 power-and-compute/tools/build.py"""
+"""Check data/*.json and embed it in every page in PAGES. Run from anywhere: python3 tools/build.py"""
 import json, re, sys
 from pathlib import Path
 

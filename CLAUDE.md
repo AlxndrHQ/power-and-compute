@@ -8,4 +8,8 @@ This project's current state and decision log live in Google Drive, shared with 
 - **Discussions/** and **Assets/** hold research, explanations, and archived copies of each look.
 The folder's "00 Index" explains the system. Code stays here and on GitHub; the "why" lives in Drive.
 
-How to edit the data and pages: see `README.md` in this folder.
+## Working here
+- Data and page edits: see `README.md`. After any data change run `python3 tools/build.py`, then `python3 tools/build.py --check`.
+- A Claude task pushes data updates to `main` every Friday at 23:00 UTC. Run `git pull --rebase` before pushing.
+- Links to keep working: the Master Index entry (`GROUPS` in `wealth-master-repo/index.html`), and the Semiconductor Earnings stack-flow link (`src/components/StackFlow.jsx` there).
+- After pushing, check that https://alxndrhq.github.io/power-and-compute/ returns 200.
