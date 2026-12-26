@@ -20,7 +20,7 @@ Every row keeps the same fields as its neighbors, a unique `key`, and an https `
 | `projects`, `permits`, `counties` | Data center campuses, decisions, and each county's rules |
 | `dates` | Upcoming events. `sort` is a sortable date |
 | `queue`, `auctions`, `pjm`, `friction` | The PJM grid: supply in line, auction results, how it affects data centers, objections |
-| `flows`, `companies`, `buyers`, `fabs` | Power contracts, energy companies, tech buyers, chip fabs. `buyers.id` and `fabs.semi` are company ids on the Semiconductor Earnings site |
+| `flows`, `companies`, `buyers`, `fabs` | Power contracts, energy companies, tech buyers, chip fabs. In `flows`, `supply` is New, Partly new, Restart or Already running; `new_mw` is how much of `mw` is added supply; `why` explains the label. `buyers.id` and `fabs.semi` are company ids on the Semiconductor Earnings site |
 | `loudoun`, `facts`, `balance` | Figures behind the smaller charts |
 | `geo`, `grid_plants`, `grid_lines`, `utilities` | Bulk federal data. Leave these alone in weekly updates |
 

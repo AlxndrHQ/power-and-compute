@@ -10,6 +10,8 @@ STAGES = {"projects": {"Operating", "Under construction", "Approved", "In review
           "energy": {"Operating", "In service", "Under construction", "Approved", "In review", "Filed", "Planned"}}
 GATES = {"Paused", "Board vote needed", "By right in set zones", "State law can bypass county", "Township by township", "Rules not checked yet"}
 
+SUPPLY = {"New", "Partly new", "Restart", "Already running"}
+
 MARKS = re.compile(r"/\*DATA-START\*/\nconst DATA = (\{.*?\});\n/\*DATA-END\*/", re.S)
 pages = {p: p.read_text(encoding="utf-8") for p in PAGES}
 for p, html in pages.items():
@@ -37,6 +39,8 @@ for name in old:
             errors.append(f"{at}: needs an https source url")
         if name in STAGES and row.get("stage") not in STAGES[name]:
             errors.append(f"{at}: unknown stage {row.get('stage')!r}")
+        if name == "flows" and (row.get("supply") not in SUPPLY or not 0 <= row.get("new_mw", -1) <= row.get("mw", 0)):
+            errors.append(f"{at}: check supply label and new_mw")
         if name == "counties" and row.get("gate") not in GATES:
             errors.append(f"{at}: unknown gate {row.get('gate')!r}")
 if errors:
